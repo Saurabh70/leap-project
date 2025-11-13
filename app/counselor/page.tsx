@@ -603,7 +603,7 @@ export default function CounselorPage() {
                                   </span>
                                 </div>
                                 <h4 className="text-lg font-semibold text-slate-900 mb-3 italic">
-                                  "{essay.question}"
+                                  &quot;{essay.question}&quot;
                                 </h4>
                                 <div className="bg-purple-50 rounded-lg p-4 mb-4">
                                   <p className="text-sm text-slate-700">
